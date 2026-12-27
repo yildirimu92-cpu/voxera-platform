@@ -5,8 +5,9 @@
   # Netlify-Env-Variablen und bricht bei fehlenden Variablen bewusst nicht ab.
   command = "node tools/build-runtime-config.mjs"
 
-[functions."outbox-retry-worker"]
-  schedule = "*/5 * * * *"
+# Pausiert am 27.12.2026, Voxera ruht. Vor Wiederaufnahme aktivieren.
+# [functions."outbox-retry-worker"]
+#   schedule = "*/5 * * * *"
 
 [functions."daily-billing-runner"]
   schedule = "0 6 * * *"
@@ -17,8 +18,9 @@
 # S4 / Stufe 2: arbeitet die Fan-out-Warteschlange ab. Haeufiger Tick, kleine
 # Batches -- ein Sync kostet 4-7 ElevenLabs-Aufrufe und Netlify schneidet bei
 # ~26s ab. Findet der Worker nichts, kostet er eine Leseabfrage.
-[functions."fanout-sync-worker"]
-  schedule = "*/5 * * * *"
+# Pausiert am 27.12.2026, Voxera ruht. Vor Wiederaufnahme aktivieren.
+# [functions."fanout-sync-worker"]
+#   schedule = "*/5 * * * *"
 
 # S4 / Stufe 3: plant naechtlich ein, was nicht auf dem aktuellen Stand ist.
 # Nachts und nicht bei jedem Deploy: ein zeitgesteuerter Lauf deckt beide

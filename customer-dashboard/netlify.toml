@@ -40,8 +40,9 @@
   to = "/index.html"
   status = 200
 
-[functions."cleanup-stale-calls"]
-  schedule = "*/5 * * * *"
+# Pausiert am 27.12.2026, Voxera ruht. Vor Wiederaufnahme aktivieren.
+# [functions."cleanup-stale-calls"]
+#   schedule = "*/5 * * * *"
 
 [functions."enforce-data-retention"]
   schedule = "17 3 * * *"
